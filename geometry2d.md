@@ -2,7 +2,7 @@
 
 This sub-module contains the calculation of points, lines and conic section in plane analytical geometry
 
-# poing2d
+# point2d
 
 一个2维点
 A 2D point
