@@ -9,7 +9,7 @@ This sub-module contains the calculation of points, lines and conic section in p
 一个2维点
 A 2D point
 
-### class Point2d([int | float], [int | float])
+### class Point2d(number, number)
 
 Example:
 ```python
@@ -35,7 +35,7 @@ Example:
 
 A straight line in a 2-dimensional space adopts the standard form of a straight line: Ax + By + C = 0
 
-### class Line2d([int | float], [int | float], [int | float])
+### class Line2d(number, number, number)
 ```python
 >>> Line2d(1, -2, 3)
 Line: (1) x + (-2) y + (3) = 0
