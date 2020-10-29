@@ -45,11 +45,11 @@ Returns the direction vector of the line, and the length of the vector is one
 >>> line = Line2d(1, 2, 3)
 >>> line.vector()
 Vector(-0.8944271909999159, 0.4472135954999579, 0.0)
->>> from geometrypy.utils import float_equal
 >>> line.vector().length()
 0.9999999999999999
 >>> line.vector().length() == 1
 False
->>> float_equal(line.vector().length(), 1)
+>>> import math
+>>> math.isclose(line.vector().length(), 1)
 True
 ```
