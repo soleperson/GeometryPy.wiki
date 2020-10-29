@@ -11,7 +11,6 @@ A 2D point
 
 ### class Point2d(number, number)
 
-Example:
 ```python
 >>> Point2d(1,2)
 Point(1, 2)
@@ -22,7 +21,6 @@ Point(1, 2)
 
 Calculate the straight-line distance between two points
 
-Example:
 ```python
 >>> p1 = Point2d(1,2)
 >>> p2 = Point2d(3,4)
