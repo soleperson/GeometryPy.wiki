@@ -44,7 +44,7 @@ Line: (1) x + (-2) y + (3) = 0
 
 Returns the direction vector of the line, and the length of the vector is one
 
-<img src="http://latex.codecogs.com/gif.latex?\overrightarrow{vector}= (\frac{B}{\sqrt{A^2 + B^2}}, \frac{-A}{\sqrt{A^2 + B^2}})" />
+<img src="http://latex.codecogs.com/gif.latex?\overrightarrow{vector}= (\frac{B}{\sqrt{A^2 + B^2}}, \frac{-A}{\sqrt{A^2 + B^2}}, 0)" />
 
 ```python
 >>> line = Line2d(1, 2, 3)
