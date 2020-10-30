@@ -27,9 +27,11 @@ Calculate the straight-line distance between two points
 ```
 
 # line2d
-2维空间中的直线，采用直线的标准形式：Ax + By + C = 0
+2维空间中的直线，采用直线的标准形式：
 
-A straight line in a 2-dimensional space adopts the standard form of a straight line: Ax + By + C = 0
+A straight line in a 2-dimensional space adopts the standard form of a straight line:
+
+<img src="http://latex.codecogs.com/gif.latex? Ax + By + C = 0" />
 
 ## class Line2d(number, number, number)
 ```python
@@ -39,6 +41,8 @@ Line: (1) x + (-2) y + (3) = 0
 
 ## vector()
 返回直线的方向向量，且该向量的长度为1
+
+<img src="http://latex.codecogs.com/gif.latex? Ax + By + C = 0" />
 
 Returns the direction vector of the line, and the length of the vector is one
 ```python
